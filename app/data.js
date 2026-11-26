@@ -1,161 +1,191 @@
-// The recipes. Each has a slug (its address), a title, the minutes it takes, how many it serves, some tags, a short
-// introduction, its ingredients and its steps.
+// Nusantara Statistics — data file.
+// Every figure below is a real, published figure from Badan Pusat Statistik
+// (BPS, Statistics Indonesia), checked 26 November 2026. Each section names
+// its source release so a visitor can verify it. Nothing here is estimated
+// or invented: where BPS has not published a number, this file does not
+// carry one.
 
-export const recipes = [
-  {
-    slug: 'lemon-chickpea-pasta',
-    title: 'Lemon chickpea pasta',
-    minutes: 25,
-    serves: 4,
-    tags: ['vegetarian', 'pantry'],
-    intro: 'Crisp chickpeas, lemon and parsley tossed through short pasta. Most of it comes from the cupboard.',
-    ingredients: [
-      '400 g short pasta, such as orecchiette or shells',
-      '1 tin (400 g) chickpeas, drained and patted dry',
-      '4 tbsp olive oil',
-      '3 garlic cloves, sliced',
-      '1/2 tsp chilli flakes',
-      'Zest and juice of 1 lemon',
-      '40 g parmesan, finely grated',
-      'A handful of parsley, chopped',
-      'Salt and black pepper',
-    ],
-    steps: [
-      'Cook the pasta in well-salted boiling water until just tender. Keep a mugful of the cooking water, then drain.',
-      'While it cooks, fry the chickpeas in the oil over a medium-high heat for 8 to 10 minutes, until golden and crisp.',
-      'Add the garlic and chilli and cook for a minute more, until the garlic smells sweet but has not browned.',
-      'Tip in the pasta with the lemon zest, lemon juice, parmesan and a splash of the cooking water. Toss until glossy.',
-      'Season, stir through the parsley and serve straight away.',
-    ],
-  },
-  {
-    slug: 'sheet-pan-chicken',
-    title: 'Sheet-pan chicken with potatoes and green beans',
-    minutes: 50,
-    serves: 4,
-    tags: ['one tray', 'family'],
-    intro: 'Everything roasts on one tray, and the chicken fat crisps the potatoes underneath.',
-    ingredients: [
-      '8 bone-in chicken thighs, skin on',
-      '800 g small potatoes, halved',
-      '250 g green beans, trimmed',
-      '1 red onion, cut into wedges',
-      '3 tbsp olive oil',
-      '2 tsp smoked paprika',
-      '1 tsp dried oregano',
-      '1 lemon, quartered',
-      'Salt and black pepper',
-    ],
-    steps: [
-      'Heat the oven to 220 °C (200 °C fan).',
-      'Toss the potatoes and onion with 2 tbsp of the oil, salt and pepper on a large tray.',
-      'Rub the chicken with the rest of the oil, the paprika, oregano and salt, and sit it skin side up on the potatoes.',
-      'Roast for 30 minutes. Add the green beans and lemon around the chicken and roast for 12 to 15 minutes more.',
-      'Check the chicken is cooked through, squeeze the roasted lemon over everything and serve.',
-    ],
-  },
-  {
-    slug: 'black-bean-tacos',
-    title: 'Black bean tacos with quick pickled onions',
-    minutes: 30,
-    serves: 4,
-    tags: ['vegetarian', 'quick'],
-    intro: 'Smoky beans, a fast pink pickle and whatever crunchy things are in the fridge.',
-    ingredients: [
-      '1 red onion, thinly sliced',
-      '120 ml cider vinegar',
-      '1 tsp sugar',
-      '2 tins (400 g each) black beans, drained',
-      '1 tbsp olive oil',
-      '1 tsp ground cumin',
-      '1 tsp chipotle paste',
-      '12 small corn tortillas',
-      '1 avocado, sliced',
-      'Sour cream, lime wedges and coriander to serve',
-    ],
-    steps: [
-      'Put the onion in a jar with the vinegar, sugar and a big pinch of salt. Shake and leave for 20 minutes.',
-      'Warm the oil in a pan, add the cumin for 30 seconds, then the beans, chipotle and a splash of water.',
-      'Simmer for 5 minutes, crushing about half the beans with a fork.',
-      'Warm the tortillas in a dry pan for 30 seconds a side.',
-      'Fill with the beans, avocado, pickled onions, sour cream and coriander, and serve with lime.',
-    ],
-  },
-  {
-    slug: 'miso-salmon',
-    title: 'Miso salmon with rice and cucumber',
-    minutes: 25,
-    serves: 2,
-    tags: ['fish', 'quick'],
-    intro: 'A sweet, salty glaze that caramelises under the grill in under ten minutes.',
-    ingredients: [
-      '2 salmon fillets',
-      '1 tbsp white miso',
-      '1 tbsp honey',
-      '1 tsp soy sauce',
-      '1 tsp rice vinegar, plus 1 tbsp for the cucumber',
-      '150 g rice',
-      '1/2 cucumber, thinly sliced',
-      '1 spring onion, sliced',
-      '1 tsp sesame seeds',
-    ],
-    steps: [
-      'Rinse the rice and cook it with 300 ml water in a covered pan for 12 minutes, then rest it off the heat for 5.',
-      'Mix the miso, honey, soy sauce and 1 tsp vinegar, and spread it over the salmon.',
-      'Grill the salmon on a lined tray, close to a hot grill, for 7 to 9 minutes until glazed and just cooked.',
-      'Toss the cucumber with the rest of the vinegar and a pinch of salt.',
-      'Serve the salmon on the rice with the cucumber, spring onion and sesame seeds.',
-    ],
-  },
-  {
-    slug: 'tomato-egg-stir-fry',
-    title: 'Tomato and egg stir-fry',
-    minutes: 15,
-    serves: 2,
-    tags: ['vegetarian', 'quick'],
-    intro: 'Soft scrambled eggs in a sweet-sour tomato sauce. Serve it over plenty of rice.',
-    ingredients: [
-      '4 eggs',
-      '3 ripe tomatoes, cut into wedges',
-      '2 tbsp neutral oil',
-      '1 garlic clove, chopped',
-      '1 tbsp ketchup',
-      '1 tsp sugar',
-      '1 tsp soy sauce',
-      '2 spring onions, sliced',
-      'Cooked rice to serve',
-    ],
-    steps: [
-      'Beat the eggs with a pinch of salt.',
-      'Heat 1 tbsp oil in a wok until shimmering, pour in the eggs and stir gently until just set. Tip onto a plate.',
-      'Add the rest of the oil and the garlic, then the tomatoes. Cook for 3 minutes until they start to collapse.',
-      'Stir in the ketchup, sugar, soy sauce and 2 tbsp water, and simmer for a minute.',
-      'Return the eggs, fold through, scatter with spring onion and serve over rice.',
-    ],
-  },
-  {
-    slug: 'red-lentil-soup',
-    title: 'Red lentil soup',
-    minutes: 40,
-    serves: 6,
-    tags: ['vegan', 'freezes well'],
-    intro: 'A thick, golden soup with cumin and a squeeze of lemon. It keeps for days.',
-    ingredients: [
-      '2 tbsp olive oil',
-      '1 onion, chopped',
-      '2 carrots, chopped',
-      '2 garlic cloves, chopped',
-      '2 tsp ground cumin',
-      '1 tsp ground turmeric',
-      '300 g red lentils, rinsed',
-      '1.5 litres vegetable stock',
-      'Juice of 1 lemon',
-    ],
-    steps: [
-      'Soften the onion and carrots in the oil over a medium heat for 8 minutes.',
-      'Add the garlic, cumin and turmeric and stir for a minute.',
-      'Add the lentils and stock, bring to the boil and simmer for 20 minutes, until the lentils have fallen apart.',
-      'Blend until smooth, or leave it rough, and add the lemon juice and salt to taste.',
-    ],
-  },
+export const SITE = {
+  name: 'Nusantara Statistics',
+  tagline: 'Indonesia in numbers',
+  updated: '26 November 2026',
+  country: 'Indonesia',
+};
+
+export const SOURCES = [
+  { label: 'Population — SUPAS 2025', detail: 'BPS, Berita Resmi Statistik No. 51/05/Th. XXIX, 5 May 2026. Population by province from the BPS SUPAS 2025 tables.' },
+  { label: 'Economy — GDP 2024 & 2025', detail: 'BPS releases of 5 February 2025 (2024) and 5 February 2026 (2025). PPP per-capita figure: World Bank WDI.' },
+  { label: 'Prices — inflation', detail: 'BPS, Berita Resmi Statistik No. 01/01/Th. XXVIII, 2 January 2025; Bank Indonesia.' },
+  { label: 'Labour — Sakernas', detail: 'BPS, Berita Resmi Statistik No. 83/11/Th. XXVII, 5 November 2024 (August 2024 round).' },
+  { label: 'Poverty', detail: 'BPS, “Profil Kemiskinan di Indonesia September 2024”, 15 January 2025; later updates to March 2026.' },
+  { label: 'Human development — HDI', detail: 'BPS, Berita Resmi Statistik, 5 November 2026 (HDI 2026); earlier years from the same annual series.' },
+  { label: 'Trade', detail: 'BPS, Laporan Bulanan Data Sosial Ekonomi, December 2024 edition.' },
 ];
+
+export const POPULATION = {
+  total: 284667253,
+  totalLabel: '284.67 million',
+  year: 2025,
+  growth: 1.08,
+  java: 158410000,
+  javaShare: 55.65,
+  dependency: 45.05,
+  elderly: 11.97,
+  // Millions of people, census and intercensal survey results.
+  series: [
+    { year: 2010, value: 237.64, label: 'SP2010' },
+    { year: 2015, value: 255.18, label: 'SUPAS 2015' },
+    { year: 2020, value: 270.20, label: 'SP2020' },
+    { year: 2025, value: 284.67, label: 'SUPAS 2025' },
+  ],
+  generations: [
+    { name: 'Post-Gen Z (born 2013–)', value: 55.93 },
+    { name: 'Gen Z (1997–2012)', value: 70.98 },
+    { name: 'Millennial (1981–1996)', value: 69.30 },
+    { name: 'Gen X (1965–1980)', value: 56.08 },
+    { name: 'Baby Boomer (1946–1964)', value: 29.35 },
+    { name: 'Pre-Boomer (1945 and earlier)', value: 3.04 },
+  ],
+  provinces: [
+    { name: 'Jawa Barat', pop: 50942801, island: 'Java' },
+    { name: 'Jawa Timur', pop: 42111119, island: 'Java' },
+    { name: 'Jawa Tengah', pop: 38261423, island: 'Java' },
+    { name: 'Sumatera Utara', pop: 15801821, island: 'Sumatra' },
+    { name: 'Banten', pop: 12582516, island: 'Java' },
+    { name: 'DKI Jakarta', pop: 10724334, island: 'Java' },
+    { name: 'Sulawesi Selatan', pop: 9571273, island: 'Sulawesi' },
+    { name: 'Lampung', pop: 9531282, island: 'Sumatra' },
+    { name: 'Sumatera Selatan', pop: 8935870, island: 'Sumatra' },
+    { name: 'Riau', pop: 6817892, island: 'Sumatra' },
+    { name: 'Sumatera Barat', pop: 5920701, island: 'Sumatra' },
+    { name: 'Kalimantan Barat', pop: 5771745, island: 'Kalimantan' },
+    { name: 'Nusa Tenggara Timur', pop: 5749684, island: 'Nusa Tenggara' },
+    { name: 'Nusa Tenggara Barat', pop: 5738081, island: 'Nusa Tenggara' },
+    { name: 'Aceh', pop: 5631760, island: 'Sumatra' },
+    { name: 'Bali', pop: 4463510, island: 'Bali' },
+    { name: 'Kalimantan Selatan', pop: 4327375, island: 'Kalimantan' },
+    { name: 'Kalimantan Timur', pop: 4050637, island: 'Kalimantan' },
+    { name: 'DI Yogyakarta', pop: 3783309, island: 'Java' },
+    { name: 'Jambi', pop: 3772062, island: 'Sumatra' },
+    { name: 'Sulawesi Tengah', pop: 3158895, island: 'Sulawesi' },
+    { name: 'Kalimantan Tengah', pop: 2847856, island: 'Kalimantan' },
+    { name: 'Sulawesi Tenggara', pop: 2840318, island: 'Sulawesi' },
+    { name: 'Sulawesi Utara', pop: 2723020, island: 'Sulawesi' },
+    { name: 'Kepulauan Riau', pop: 2215913, island: 'Sumatra' },
+    { name: 'Bengkulu', pop: 2140142, island: 'Sumatra' },
+    { name: 'Maluku', pop: 1972606, island: 'Maluku' },
+    { name: 'Kepulauan Bangka Belitung', pop: 1552391, island: 'Sumatra' },
+    { name: 'Sulawesi Barat', pop: 1527159, island: 'Sulawesi' },
+    { name: 'Papua Tengah', pop: 1493906, island: 'Papua' },
+    { name: 'Papua Pegunungan', pop: 1486352, island: 'Papua' },
+    { name: 'Maluku Utara', pop: 1375306, island: 'Maluku' },
+    { name: 'Gorontalo', pop: 1243416, island: 'Sulawesi' },
+    { name: 'Papua', pop: 1074761, island: 'Papua' },
+    { name: 'Kalimantan Utara', pop: 750146, island: 'Kalimantan' },
+    { name: 'Papua Barat Daya', pop: 637189, island: 'Papua' },
+    { name: 'Papua Barat', pop: 588374, island: 'Papua' },
+    { name: 'Papua Selatan', pop: 550308, island: 'Papua' },
+  ],
+};
+
+export const ECONOMY = {
+  // GDP at current prices, trillion rupiah.
+  gdpNominal: [
+    { year: 2024, value: 22139 },
+    { year: 2025, value: 23821.1 },
+  ],
+  growth: [
+    { year: 2023, value: 5.05 },
+    { year: 2024, value: 5.03 },
+    { year: 2025, value: 5.11 },
+  ],
+  perCapita: [
+    { year: 2024, rp: 78.61, usd: 4960.3 },
+    { year: 2025, rp: 83.7, usd: 5083.4 },
+  ],
+  pppPerCapita2024: 16515.3,
+  gdpUsd2024: 1.40,
+  trade: {
+    exportsDec2024: 23.46,
+    importsDec2024: 21.22,
+    nonOilExportsDec2024: 21.92,
+    manufacturingExportsDec2024: 17.61,
+    surplusNov2024: 4.42,
+    surplusJanNov2024: 28.86,
+    reservesNov2024: 150.2,
+  },
+};
+
+export const PRICES = {
+  inflationYoy: [
+    { label: 'Dec 2023', value: 2.61 },
+    { label: 'Nov 2024', value: 1.55 },
+    { label: 'Dec 2024', value: 1.57 },
+  ],
+  latest: { label: 'December 2024', yoy: 1.57, mom: 0.44, ytd: 1.57, core: 2.26, ihk: 106.80 },
+  target: '2.5% ± 1%',
+};
+
+export const LABOUR = {
+  // Open unemployment rate (TPT), percent, August rounds.
+  tpt: [
+    { year: 2019, value: 5.23 },
+    { year: 2020, value: 7.07 },
+    { year: 2021, value: 6.49 },
+    { year: 2022, value: 5.86 },
+    { year: 2023, value: 5.32 },
+    { year: 2024, value: 4.91 },
+  ],
+  unemployed: 7.47,
+  labourForce: 152.11,
+  avgWage: 3.27,
+};
+
+export const POVERTY = {
+  series: [
+    { label: 'Mar 2024', rate: 9.03, people: 25.22 },
+    { label: 'Sep 2024', rate: 8.57, people: 24.06 },
+    { label: 'Mar 2025', rate: 8.47, people: 23.85 },
+    { label: 'Sep 2025', rate: 8.25, people: 23.36 },
+    { label: 'Mar 2026', rate: 8.07, people: 22.93 },
+  ],
+  lineSep2024: 595242,
+  extremeSep2024: 1.13,
+  javaShare: 52.45,
+  byProvince: [
+    { name: 'Nusa Tenggara Barat', rate: 11.91 },
+    { name: 'Jawa Timur', rate: 9.50 },
+    { name: 'Jawa Barat', rate: 7.08 },
+    { name: 'Kalimantan Timur', rate: 5.51 },
+  ],
+};
+
+export const DEVELOPMENT = {
+  hdi: [
+    { year: 2022, value: 73.77 },
+    { year: 2023, value: 74.39 },
+    { year: 2024, value: 75.02 },
+    { year: 2025, value: 75.90 },
+    { year: 2026, value: 76.59 },
+  ],
+  components: [
+    { year: 2024, life: 74.15, schoolExp: 13.21, schoolMean: 8.85, spend: 12.341 },
+    { year: 2025, life: 74.47, schoolExp: 13.30, schoolMean: 9.07, spend: 12.802 },
+    { year: 2026, life: 74.68, schoolExp: 13.34, schoolMean: 9.16, spend: 13.37 },
+  ],
+  topProvinces: [
+    { name: 'DKI Jakarta', value: 85.05 },
+    { name: 'DI Yogyakarta', value: 82.48 },
+    { name: 'Kepulauan Riau', value: 80.53 },
+  ],
+};
+
+export function fmtInt(n) {
+  return n.toLocaleString('en-US');
+}
+export function fmtMillions(n) {
+  return (n / 1e6).toFixed(2) + ' million';
+}
+export function shareOf(pop) {
+  return ((pop / POPULATION.total) * 100).toFixed(2) + '%';
+}

@@ -3,13 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weeknight Kitchen</title>
+<meta name="description" content="Nusantara Statistics — Indonesia in numbers: population, economy, prices, labour, poverty and human development, with real figures from BPS. Fully offline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a453f'/%3E%3Ctext x='16' y='22' font-size='18' font-family='Georgia,serif' font-weight='bold' fill='%23f2c14e' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<title>Nusantara Statistics — Indonesia in numbers</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
-<header><a href="#/">Weeknight Kitchen</a></header>
-<main id="app"></main>
-<footer>Six recipes for busy evenings.</footer>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <h1><a href="#/">Nusantara Statistics</a></h1>
+      <span class="tagline">Indonesia in numbers · Figures from BPS</span>
+    </div>
+    <nav id="nav" aria-label="Sections">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/poverty" data-route="poverty">Poverty</a>
+      <a href="#/development" data-route="development">Development</a>
+      <a href="#/provinces" data-route="provinces">Provinces</a>
+      <a href="#/sources" data-route="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <main id="app"></main>
+  <footer class="site-footer">
+    Nusantara Statistics is an independent, original presentation of public
+    statistics. All figures come from Badan Pusat Statistik (BPS), Statistics
+    Indonesia, and are credited on every page. Updated 26 November 2026.
+    This site runs entirely from its own files — no network request is made.
+  </footer>
+</div>
 </body>
 </html>
